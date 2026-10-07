@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 This web application helps users find nearby CNG pumps and check whether CNG is currently available or not.  
-It aims to reduce fuel waiting time and improve route planning for CNG vehicle users.
+It aims to reduce fuel waiting time and improve route planning for CNG vehicle users...
 
 ---
 
